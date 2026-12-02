@@ -372,10 +372,10 @@ Retain incident packs per the entity's evidence retention policy and APRA expect
 
 ## Related Frameworks in This Repository
 
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md)
-- [SOC 2 Type II](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/SOC2/CSW-SOC2-Technical-Runbook.md)
-- [PCI DSS v4.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/PCI-DSS-v4/CSW-PCI-DSS-Technical-Runbook.md) — where the entity processes card data
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — useful technical control reference for control-design conversations
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md)
+- [SOC 2 Type II](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/SOC2/CSW-SOC2-Reference-Design.md)
+- [PCI DSS v4.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/PCI-DSS-v4/CSW-PCI-DSS-Reference-Design.md) — where the entity processes card data
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — useful technical control reference for control-design conversations
 
 ---
 
@@ -391,4 +391,4 @@ Retain incident packs per the entity's evidence retention policy and APRA expect
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
